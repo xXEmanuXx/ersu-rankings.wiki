@@ -1,5 +1,5 @@
 # Environment Setup
-To use the codebase environment you must use **[Docker](docker.com)**
+To use the codebase environment you must use **Docker**
 
 * Create an external volume named 'db-data' using `docker volume create db-data` 
 * Create a 'secret' directory in the root of the project and create the respective secret files
@@ -9,4 +9,4 @@ To use the codebase environment you must use **[Docker](docker.com)**
 * Add .pdf and .xlsx files inside the `data` directory and use them to generate the new `first_years.txt` and `subsequent_years.txt` files
   when new data is ready. These files will then be placed inside the `data/initial` directory
 * (Optional) Modify the `01-user.sql` located inside the `data/initial/db` directory to change user password 
-* Execute the `start.bat` or `start.sh` file to start the containers. It will automatically add the `data/initial` folder into the `db-data` volume
+* Execute the `start.bat` or `start.sh` file to start the containers. It will automatically add the `data/initial` folder into the db-data volume
