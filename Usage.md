@@ -10,3 +10,4 @@ To use the codebase environment you must use **Docker**
   when new data is ready. These files will then be placed inside the `data/initial` directory
 * (Optional) Modify the `01-user.sql` located inside the `data/initial/db` directory to change user password 
 * Execute the `start.bat` or `start.sh` file to start the containers. It will automatically add the `data/initial` folder into the db-data volume
+* Use `docker compose stop` to stop the containers and `docker compose down -v` to remove the containers and their associated anonymous volumes (one is used by the db container)
